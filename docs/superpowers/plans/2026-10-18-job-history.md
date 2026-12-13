@@ -805,7 +805,7 @@ Docker passes are not Unraid passes (FAT flash, shfs, the box's bash/rsync/php).
 Template (as used on 2026-10-17):
 ```bash
 SHA=<full sha of the pushed dev tip>
-BASE=${BASE:-https://raw.githubusercontent.com/FugginOld/Unraid-Rebalance/$SHA/source/usr/local/emhttp/plugins/rebalance}
+BASE=${BASE:-https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-Rebalance/$SHA/source/usr/local/emhttp/plugins/rebalance}
 PLUG=${PLUG:-/usr/local/emhttp/plugins/rebalance}
 CTL=${CTL:-$PLUG/scripts/rebalance-ctl}
 FILES='
