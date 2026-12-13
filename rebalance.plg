@@ -2,7 +2,7 @@
 <!DOCTYPE PLUGIN [
 <!ENTITY name      "rebalance">
 <!ENTITY author    "FugginOld">
-<!ENTITY owner     "Fuggin-Unraid">
+<!ENTITY owner     "FugginOld-Unraid">
 <!ENTITY repo      "Unraid-Rebalance">
 <!ENTITY version   "2026.12.08">
 <!ENTITY md5       "ae92d81ca3ef6cad72eced1a4962582b">
