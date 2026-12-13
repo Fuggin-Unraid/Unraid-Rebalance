@@ -13,7 +13,7 @@ An Unraid plugin that rebalances array data so every data disk is filled to the 
 **Manually:** Plugins → Install Plugin, paste:
 
 ```
-https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-Rebalance/main/rebalance.plg
+https://raw.githubusercontent.com/FugginOld-Unraid/Unraid-Rebalance/main/rebalance.plg
 ```
 
 Then open **Settings → User Utilities → Array Rebalance**. Start with **Dry run**. The **Data Move** tab moves ticked disks, folders or files to the disks you tick, keeping their paths.
@@ -86,4 +86,4 @@ Packages are published as GitHub release assets by CI; nothing binary is committ
 
 To test locally: `bash tests/engine_test.sh` and `bash build.sh`.
 
-The Community Applications listing lives in [Fuggin-Unraid/unraid-templates](https://github.com/Fuggin-Unraid/unraid-templates) (`plugins/unraid-balance.xml`) and only points at `rebalance.plg` here. Version and changelog are read from the `.plg`, so releases don't touch the template repo.
+The Community Applications listing lives in [FugginOld-Unraid/unraid-templates](https://github.com/FugginOld-Unraid/unraid-templates) (`plugins/Unraid-Rebalance.xml`) and only points at `rebalance.plg` here. Version and changelog are read from the `.plg`, so releases don't touch the template repo.
