@@ -2,19 +2,20 @@
 <!DOCTYPE PLUGIN [
 <!ENTITY name      "rebalance">
 <!ENTITY author    "FugginOld">
+<!ENTITY owner     "Fuggin-Unraid">
 <!ENTITY repo      "Unraid-Rebalance">
 <!ENTITY version   "2026.12.08">
 <!ENTITY md5       "ae92d81ca3ef6cad72eced1a4962582b">
 <!ENTITY launch    "Settings/Rebalance">
-<!ENTITY pluginURL "https://raw.githubusercontent.com/&author;/&repo;/main/&name;.plg">
+<!ENTITY pluginURL "https://raw.githubusercontent.com/&owner;/&repo;/main/&name;.plg">
 <!ENTITY pkg       "&name;-&version;-x86_64-1">
-<!ENTITY pkgURL    "https://github.com/&author;/&repo;/releases/download/&version;/&pkg;.txz">
+<!ENTITY pkgURL    "https://github.com/&owner;/&repo;/releases/download/&version;/&pkg;.txz">
 <!ENTITY plugin    "/boot/config/plugins/&name;">
 <!ENTITY emhttp    "/usr/local/emhttp/plugins/&name;">
 ]>
 
 <PLUGIN name="&name;" author="&author;" version="&version;" launch="&launch;" pluginURL="&pluginURL;"
-        icon="balance-scale" min="6.12.0" support="https://github.com/&author;/&repo;/issues">
+        icon="balance-scale" min="6.12.0" support="https://github.com/&owner;/&repo;/issues">
 
 <CHANGES>
 ###2026.12.08###
